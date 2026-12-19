@@ -9,3 +9,8 @@ public class forloop{
 
     }
 }
+// same can be also achieved as follow :
+ // int i=1;
+ //for(;i<=4)
+ //{ System.out.println()....)
+ // i++;}
