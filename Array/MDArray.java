@@ -1,4 +1,4 @@
-
+package Array;
 public class MDArray {
 public static void main(String[] args) {
     int nums[][]=new int[3][4];//3 rows and 4 columns

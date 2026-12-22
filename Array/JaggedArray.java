@@ -1,3 +1,6 @@
+
+package Array;
+
 public class JaggedArray {
     public static void main(String[] args) {
         int nums[][] = new int[3][]; // jagged array with 3 rows and variable columns

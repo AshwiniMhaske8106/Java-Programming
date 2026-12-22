@@ -1,5 +1,5 @@
 
-
+package Array;
 public class Array3D {
     public static void main(String[] args) {
         int nums[][][]=new int[3][4][2];//3 rows and 4 columns and 2 depth
